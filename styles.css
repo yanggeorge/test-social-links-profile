@@ -1,0 +1,113 @@
+@font-face {
+  font-family: "Inter";
+  src: url("assets/fonts/Inter-VariableFont_slnt\,wght.ttf")
+    format("truetype-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --color-white: hsl(0, 0%, 100%);
+  --color-black: hsl(0, 0%, 0%);
+  --color-green: hsl(75, 94%, 57%);
+  --color-gray-900: hsl(0, 0%, 8%);
+  --color-gray-800: hsl(0, 0%, 12%);
+  --color-gray-700: hsl(0, 0%, 20%);
+
+  --text-title-xl: 700 24px/150% "Inter", sans-serif;
+  --text-body-base: 400 14px/150% "Inter", sans-serif;
+  --text-body-bold: 700 14px/150% "Inter", sans-serif;
+
+  --spacing-50: 0.25rem; /* 4px */
+  --spacing-100: 0.5rem; /* 8px */
+  --spacing-150: 0.75rem; /* 12px */
+  --spacing-200: 1rem; /* 16px */
+  --spacing-300: 1.5rem; /* 24px */
+  --spacing-500: 2.5rem; /* 40px */
+}
+
+html,
+body {
+  height: 100%;
+  font-family: "Inter", sans-serif;
+  line-height: 1.5;
+  letter-spacing: 0px;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: var(--color-gray-900);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: var(--spacing-500);
+  max-width: 384px;
+  border-radius: 12px;
+  background-color: var(--color-gray-800);
+  gap: var(--spacing-300);
+}
+
+img {
+  width: 88px;
+  height: 88px;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 999px;
+}
+
+.name-location {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: var(--spacing-50);
+}
+
+.name {
+  font: var(--text-title-xl);
+  color: var(--color-white);
+}
+
+.location {
+  font: var(--text-body-bold);
+  color: var(--color-green);
+}
+
+.description {
+  font: var(--text-body-base);
+  color: var(--color-white);
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: var(--spacing-200);
+  width: 100%;
+}
+
+.links > span {
+  width: 100%;
+  font: var(--text-body-bold);
+  color: var(--color-white);
+  background-color: var(--color-gray-700);
+  border-radius: 4px;
+  padding: 12px;
+  text-align: center;
+}
+
+.links > span:hover {
+  background-color: var(--color-green);
+  color: var(--color-black);
+  cursor: pointer;
+}
