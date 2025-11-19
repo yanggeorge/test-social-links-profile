@@ -65,7 +65,7 @@ body {
   background-color: var(--color-gray-900);
 }
 
-.card {
+.profile-card {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -78,21 +78,22 @@ body {
   gap: var(--spacing-300);
 }
 
-img {
+.avatar {
   width: 88px;
   height: 88px;
   display: block;
   object-fit: cover;
   object-position: center;
-  border-radius: 999px;
+  border-radius: 50%;
 }
 
-.name-location {
+.profile-info {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   gap: var(--spacing-50);
+  text-align: center;
 }
 
 .name {
@@ -108,9 +109,10 @@ img {
 .description {
   font: var(--text-body-base);
   color: var(--color-white);
+  text-align: center;
 }
 
-.links {
+.social-links {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -119,17 +121,28 @@ img {
   width: 100%;
 }
 
-.links > span {
+.social-links > li {
   width: 100%;
+}
+
+.social-links a {
+  display: block;
+  width: 100%;
+
   font: var(--text-body-bold);
   color: var(--color-white);
   background-color: var(--color-gray-700);
+  text-decoration: none;
+
   border-radius: 8px;
   padding: 12px;
   text-align: center;
+
+  /* 加上一点过渡动画让体验更好 */
+  transition: background-color 0.2s, color 0.2s;
 }
 
-.links > span:hover {
+.social-links a:hover {
   background-color: var(--color-green);
   color: var(--color-black);
   cursor: pointer;
